@@ -34,7 +34,7 @@ jarvis-voice-assistant/
    cd jarvis-voice-assistant
 
 3. Install required libraries:
-   pip install speechrecognition pyttsx3 pyaudio
+   pip install Speechrecognition pyttsx3 pyaudio
 
 4. Run the program:
    python main.py
